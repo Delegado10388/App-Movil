@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="4dp"
+    app:cardBackgroundColor="@android:color/white"
+    app:cardCornerRadius="12dp"
+    app:strokeColor="@color/neutral_200"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Header con nombre y monto -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvGoalName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Nombre de la meta"
+                android:textStyle="bold"
+                android:textColor="@color/neutral_900" />
+
+            <TextView
+                android:id="@+id/tvGoalAmount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="S/ 0.00"
+                android:textStyle="bold"
+                android:textColor="@color/green_700" />
+        </LinearLayout>
+
+        <!-- Descripción -->
+        <TextView
+            android:id="@+id/tvGoalDesc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Descripción..."
+            android:textColor="@color/neutral_700"
+            android:textSize="12sp" />
+
+        <!-- Progreso numérico -->
+        <TextView
+            android:id="@+id/tvGoalProgressLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="0% - S/0.00 / S/0.00"
+            android:textColor="@color/neutral_700"
+            android:textSize="12sp" />
+
+        <!-- Barra de progreso -->
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progressGoal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:layout_marginTop="4dp"
+            android:indeterminate="false"
+            app:trackCornerRadius="8dp"
+            app:trackThickness="8dp"
+            app:indicatorColor="@color/green_700"
+            app:trackColor="@color/neutral_200" />
+
+
+        <!-- Categoría y fecha -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvGoalCategory"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Categoría"
+                android:textColor="@color/neutral_600"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvGoalDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="dd/MM/yyyy"
+                android:textColor="@color/neutral_600"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- Acciones -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:layout_marginTop="8dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAportar"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Aportar"
+                android:textAllCaps="false"
+                style="@style/Widget.Material3.Button.TonalButton" />
+
+            <Space
+                android:layout_width="8dp"
+                android:layout_height="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnCompletar"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Completar"
+                android:textAllCaps="false"
+                style="@style/Widget.Material3.Button.ElevatedButton" />
+
+            <Space
+                android:layout_width="8dp"
+                android:layout_height="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEditar"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Editar"
+                android:textAllCaps="false"
+                style="@style/Widget.Material3.Button.OutlinedButton" />
+
+            <Space
+                android:layout_width="8dp"
+                android:layout_height="0dp" />
+
+            <ImageButton
+                android:id="@+id/btnEliminar"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Eliminar"
+                android:src="@drawable/ic_delete"
+                app:tint="@color/red_700" />
+        </LinearLayout>
+
+        <!-- Etiqueta de meta completada -->
+        <TextView
+            android:id="@+id/tvGoalCompleted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Meta completada el 01/01/2025"
+            android:textColor="@color/green_700"
+            android:textStyle="bold"
+            android:visibility="gone" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

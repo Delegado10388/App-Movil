@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "771424600977",
+    "project_id": "finsave-51f66",
+    "storage_bucket": "finsave-51f66.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771424600977:android:021cdb9ffd3131b9091030",
+        "android_client_info": {
+          "package_name": "com.example.finsave"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "771424600977-v7bes8ts6grmrk9b992l6jojmlgt5qvj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.finsave",
+            "certificate_hash": "e909575992256cf5ca0daba44dcd550c33e459d3"
+          }
+        },
+        {
+          "client_id": "771424600977-3r2kf1884i1scmo8c98tja4pntp1k958.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTQGhh2hp3R5IkDX5YjdYBm0NuuWoLEzo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "771424600977-3r2kf1884i1scmo8c98tja4pntp1k958.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

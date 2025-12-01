@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_profile"
+        android:title="Perfil"
+        android:icon="@drawable/ic_person" />
+
+    <!-- ⭐ NUEVA OPCIÓN -->
+    <item
+        android:id="@+id/nav_registro_anual"
+        android:title="Ahorros Anuales"
+        android:icon="@drawable/ic_receipt" />
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="Cerrar sesión"
+        android:icon="@drawable/ic_logout" />
+
+</menu>

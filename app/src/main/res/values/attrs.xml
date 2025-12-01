@@ -1,0 +1,9 @@
+<resources>
+    <declare-styleable name="SectionEmpty">
+        <attr name="sectionTitle" format="string"/>
+        <attr name="sectionBadgeText" format="string"/>
+        <attr name="sectionIcon" format="reference"/>
+        <attr name="sectionMessage" format="string"/>
+        <attr name="sectionBtnText" format="string"/>
+    </declare-styleable>
+</resources>

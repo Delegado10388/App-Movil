@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Finsave</string>
+    <string name="cd_menu">Abrir menú</string>
+    <string name="ingreso">Ingreso</string>
+    <string name="gasto">Gasto</string>
+    <string name="meta_ahorro_add">+ Meta de Ahorro</string>
+
+    <string name="ingresos_totales">Ingresos Totales</string>
+    <string name="total_ahorrado">Total Ahorrado</string>
+    <string name="gastos_mes">Gastos del Mes</string>
+    <string name="balance_neto">Balance Neto</string>
+
+    <string name="ingresos_recientes">Ingresos Recientes</string>
+    <string name="metas_ahorro">Metas de Ahorro</string>
+    <string name="gastos_recientes">Gastos Recientes</string>
+
+    <string name="empty_ingresos">Sin ingresos registrados\nRegistra tus ingresos para tener un control completo de tus finanzas.</string>
+    <string name="empty_metas">¡Establece tu primera meta!\nCrea metas de ahorro para alcanzar tus objetivos financieros.</string>
+    <string name="empty_gastos">Sin gastos registrados\nRegistra tus gastos para mantener control.</string>
+
+    <string name="registrar_ingreso">Registrar Ingreso</string>
+    <string name="registrar_gasto">Registrar Gasto</string>
+    <string name="crear_meta">Crear Meta de Ahorro</string>
+    <string name="default_web_client_id">771424600977-3r2kf1884i1scmo8c98tja4pntp1k958.apps.googleusercontent.com</string>
+
+    <!-- ✅ Agrega esta línea -->
+    <string name="facebook_app_id">1372235531192996</string>
+    <string name="facebook_client_token">218c8a6732f27fce104cc9ddc54c5ed6</string>
+    <string name="back">Regresar</string>
+    <string name="recaptcha_site_key">6Lc0TBQsAAAAAKJ0AuEs7QKz0nTZEZmlUoYwVdQb</string>
+
+</resources>

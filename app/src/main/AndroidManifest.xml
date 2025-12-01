@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permisos -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".MyApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Finsave">
+
+        <!-- Facebook SDK -->
+        <meta-data
+            android:name="com.facebook.sdk.ApplicationId"
+            android:value="@string/facebook_app_id" />
+
+        <meta-data
+            android:name="com.facebook.sdk.ClientToken"
+            android:value="@string/facebook_client_token" />
+
+        <!-- Firebase Auth -->
+        <meta-data
+            android:name="com.google.firebase.auth.API_KEY"
+            android:value="@string/google_api_key" />
+
+        <meta-data
+            android:name="com.google.firebase.auth.LIBRARY_VERSION"
+            android:value="21.0.0" />
+
+        <meta-data
+            android:name="com.google.firebase.auth.APP_CHECK_PROVIDER"
+            android:value="play_integrity" />
+
+        <meta-data
+            android:name="firebaseAppCheckDebug"
+            android:value="true" />
+
+        <meta-data
+            android:name="com.google.firebase.auth.api.gms.config.RecaptchaConfigProvider"
+            android:value="auto" />
+
+        <meta-data
+            android:name="com.google.firebase.auth.RECAPTCHA_SITE_KEY"
+            android:value="@string/recaptcha_site_key" />
+
+        <!-- Activity principal -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <!-- Lanzador -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- 🔥 Deep link para GitHub OAuth -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:scheme="finsave"
+                    android:host="auth"
+                    android:path="/callback" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Registro (sin deep link) -->
+        <activity android:name=".RegisterActivity" android:exported="true" />
+
+        <!-- Otras actividades -->
+        <activity android:name=".HomeActivity" android:exported="false" />
+        <activity android:name=".PerfilActivity" android:exported="false" />
+        <activity android:name=".RegistrarIngresoActivity" android:exported="false" />
+        <activity android:name=".RegistrarGastoActivity" android:exported="false" />
+        <activity android:name=".CrearMetaActivity" android:exported="false" />
+        <activity android:name=".IngresosActivity" android:exported="false" />
+        <activity android:name=".GastosActivity" android:exported="false" />
+        <activity android:name=".MovementsListActivity" android:exported="false" />
+        <activity android:name=".HistorialMetasActivity" android:exported="false" />
+        <activity android:name=".RegistroAnualActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>
